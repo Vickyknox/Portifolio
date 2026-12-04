@@ -1,0 +1,234 @@
+.contact-section{
+
+    width:100%;
+
+    min-height:75vh;
+
+    padding:80px 8vw;
+
+}
+
+.contact-header{
+
+    max-width:1100px;
+
+    margin:auto;
+
+}
+
+.contact-tag{
+
+    letter-spacing:.35em;
+
+    opacity:.55;
+
+    font-size:13px;
+
+}
+
+.contact-header h2{
+
+    margin-top:14px;
+
+    font-size:52px;
+
+    font-weight:500;
+
+}
+
+.contact-header p{
+
+    margin-top:18px;
+
+    font-size:18px;
+
+    opacity:.65;
+
+    max-width:650px;
+
+    line-height:1.7;
+
+}
+
+.contact-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+    margin-top:60px;
+
+}
+
+.contact-box{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:40px 25px;
+
+    border-radius:28px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.06);
+
+    backdrop-filter:blur(22px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.4s;
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.35);
+
+}
+
+.contact-box::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:280px;
+
+    height:280px;
+
+    left:-80px;
+
+    top:-80px;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(124,124,255,.18),
+            transparent 70%
+        );
+
+    filter:blur(60px);
+
+    transition:.4s;
+
+}
+
+.contact-box:hover{
+
+    transform:translateY(-8px);
+
+    border-color:rgba(124,124,255,.18);
+
+    box-shadow:
+        0 35px 80px rgba(0,0,0,.45),
+        0 0 35px rgba(124,124,255,.12);
+
+}
+
+.contact-icon{
+
+    font-size:34px;
+
+    color:#7c7cff;
+
+    margin-bottom:20px;
+
+}
+
+.contact-box h4{
+
+    font-size:22px;
+
+    margin-bottom:12px;
+
+    font-weight:500;
+
+}
+
+.contact-box p{
+
+    opacity:.7;
+
+    font-size:16px;
+
+    line-height:1.6;
+
+}
+
+/* Buttons */
+
+.contact-buttons{
+
+    width:520px;
+
+    margin:55px auto 0;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:8px;
+
+    border-radius:60px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.contact-buttons a{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:15px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    color:white;
+
+    transition:.35s;
+
+}
+
+.contact-buttons a:hover{
+
+    background:rgba(124,124,255,.18);
+
+    box-shadow:
+        0 0 25px rgba(124,124,255,.22);
+
+}
+
+/* Footer */
+
+.portfolio-footer{
+
+    text-align:center;
+
+    margin-top:70px;
+
+    opacity:.6;
+
+    letter-spacing:.08em;
+
+    font-size:14px;
+
+}

@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background:
+    linear-gradient(
+      135deg,
+      #0b0d10 0%,
+      #0e1224 35%,
+      #0b0d10 70%,
+      #090a0f 100%
+    );
+  color: white;
+  font-family: Inter, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+.spacer {
+  height: 6vh;
+}
+
+/* Glass */
+.glass-inline {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border-radius: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+}
+
+/* Navbar */
+.cinematic-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 60;
+  pointer-events: none;
+}
+
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 8vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  letter-spacing: 0.45em;
+  font-size: 13px;
+  cursor: pointer;
+  opacity: 0.9;
+  pointer-events: auto;
+}
+
+.nav-links {
+  display: flex;
+  gap: 36px;
+}
+
+.nav-links span {
+  font-size: 12px;
+  letter-spacing: 0.25em;
+  opacity: 0.55;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+  pointer-events: auto;
+}
+
+.nav-links span:hover {
+  opacity: 1;
+}
+
+
+.image-wrapper:hover .image-glow-strong {
+  opacity: 1;
+  filter: blur(120px);
+}
+
+.image-wrapper:hover .hero-image {
+  transform: scale(1.04);
+}
+
+.role-highlight {
+  background: linear-gradient(
+    90deg,
+    rgba(124, 124, 255, 1),
+    rgba(124, 124, 255, 0.6)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+#about,
+#skills,
+#projects,
+#contact {
+  scroll-margin-top: 90px;
+}
