@@ -1,6 +1,6 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 
-import profile from "../assets/profile.webp";
+import profile from "src/assets/Profile.webp";
 
 import RoleSlider from "./RoleSlider";
 import FloatingSkills from "./FloatingSkills";
