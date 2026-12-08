@@ -33,6 +33,7 @@ export default function Navbar() {
         <div className="nav-links">
           <span onClick={() => scrollTo("about")}>About</span>
           <span onClick={() => scrollTo("projects")}>Projects</span>
+          <span onClick={() => scrollTo("Skills")}>Skills</span>
           <span onClick={() => scrollTo("contact")}>Contact</span>
         </div>
       </div>

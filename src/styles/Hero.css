@@ -334,19 +334,7 @@
   flex-shrink: 0;
 }
 
-.hero-card-content h4 {
-  font-size: 16px;
 
-  margin-bottom: 10px;
-}
-
-.hero-card-content p {
-  font-size: 14px;
-
-  opacity: 0.72;
-
-  line-height: 1.55;
-}
 
 .work-card{
 

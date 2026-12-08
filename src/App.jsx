@@ -3,7 +3,7 @@ import Hero from "./components/Hero";
 import About from "./components/About";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
-// import Skills from "./components/Skills";
+import Skills from "./components/Skills";
 
 export default function App() {
   return (
@@ -21,13 +21,14 @@ export default function App() {
         <About />
       </div>
 
-      {/* SKILLS (build later) */}
-      {/* <div id="skills"><Skills /></div> */}
 
       {/* PROJECTS (build later) */}
       <div id="projects">
         <Projects />
       </div>
+
+      {/* SKILLS (build later) */}
+      <div id="Skills"><Skills /></div>
 
       <div id="contact">
         <Contact />

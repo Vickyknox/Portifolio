@@ -45,7 +45,7 @@ export default function Contact() {
 
           <h4>Email</h4>
 
-          <p>vivek@example.com</p>
+          <p>vivek2004rotta@gmail.com</p>
         </div>
 
         <div className="contact-box">
@@ -85,7 +85,7 @@ export default function Contact() {
         whileInView={{ opacity: 0.7 }}
         transition={{ delay: 0.4 }}
       >
-        Designed & Developed by Vivek Rotta
+        {/* Designed & Developed by Vivek Rotta */}
       </motion.div>
     </section>
   );
